@@ -1,0 +1,25 @@
+h1{
+    text-align: center;
+    front-size:40px;
+    color: brown;
+    border:2px solid brown;
+    border-radius: 15px;
+}
+
+p{
+    font-size: 25px;
+}
+
+img{
+    width: 300px;
+    height: 300x;
+}
+body{
+    background-color: rgb(237, 196, 180);
+}
+
+nav a{
+    background-color: rgb(215, 108, 62);
+    text-decoration: none;
+    margin:10px;
+}
